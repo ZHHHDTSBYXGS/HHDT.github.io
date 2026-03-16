@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>珠海市恒华电梯设备有限公司 - 日立电梯授权代理商</title>
+    <meta name="description" content="珠海市恒华电梯设备有限公司，日立电梯珠海地区主要代理商、港澳地区唯一授权安装单位，国家A级安装维修改造资质，集电梯销售、安装、维修、保养于一体的专业化企业。">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        /* 导航栏 */
+        .navbar {
+            background-color: #005EA6 !important;
+            padding: 1rem 0;
+        }
+        .navbar-brand {
+            color: #fff !important;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .nav-link {
+            color: #fff !important;
+            margin: 0 0.8rem;
+            transition: all 0.3s;
+        }
+        .nav-link:hover {
+            color: #FFD700 !important;
+        }
+        /* 轮播图 */
+        .carousel-item {
+            height: 80vh;
+            min-height: 400px;
+        }
+        .carousel-item img {
+            object-fit: cover;
+            height: 100%;
+            filter: brightness(0.7);
+        }
+        .carousel-caption {
+            top: 50%;
+            transform: translateY(-50%);
+            bottom: auto;
+        }
+        .carousel-caption h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        .carousel-caption p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+        /* 通用板块样式 */
+        .section {
+            padding: 6rem 0;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+            position: relative;
+        }
+        .section-title h2 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #005EA6;
+        }
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color: #FFD700;
+            margin: 1rem auto 0;
+        }
+        /* 公司简介 */
+        .intro-card {
+            background-color: #f8f9fa;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .intro-list {
+            list-style: none;
+            margin-top: 1.5rem;
+        }
+        .intro-list li {
+            margin: 0.8rem 0;
+            display: flex;
+            align-items: center;
+        }
+        .intro-list li i {
+            color: #005EA6;
+            font-size: 1.2rem;
+            margin-right: 0.8rem;
+        }
+        /* 核心优势 */
+        .advantage-card {
+            border: none;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            height: 100%;
+            transition: all 0.3s;
+            margin-bottom: 2rem;
+        }
+        .advantage-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+        .advantage-card i {
+            font-size: 2.5rem;
+            color: #005EA6;
+            margin-bottom: 1.5rem;
+        }
+        .advantage-card h3 {
+            color: #005EA6;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        /* 工程案例 */
+        .project-card {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        .project-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: all 0.3s;
+        }
+        .project-card:hover img {
+            transform: scale(1.05);
+        }
+        .project-card .card-body {
+            padding: 1.5rem;
+        }
+        .project-card h5 {
+            color: #005EA6;
+            font-weight: bold;
+        }
+        /* 服务体系 */
+        .service-bg {
+            background-color: #f8f9fa;
+        }
+        .service-step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+        .service-step .step-num {
+            width: 40px;
+            height: 40px;
+            background-color: #005EA6;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+        /* 联系我们 */
+        .contact-card {
+            background-color: #005EA6;
+            color: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            height: 100%;
+        }
+        .contact-card h3 {
+            margin-bottom: 2rem;
+            font-weight: bold;
+        }
+        .contact-list {
+            list-style: none;
+        }
+        .contact-list li {
+            margin: 1.2rem 0;
+            display: flex;
+            align-items: center;
+        }
+        .contact-list li i {
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            width: 30px;
+            text-align: center;
+        }
+        .contact-form {
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+            padding: 2rem;
+            border-radius: 8px;
+            height: 100%;
+        }
+        /* 页脚 */
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 3rem 0 1rem;
+            text-align: center;
+        }
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        .copyright {
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #555;
+        }
+        /* 响应式调整 */
+        @media (max-width: 992px) {
+            .carousel-caption h1 {
+                font-size: 2.5rem;
+            }
+            .section {
+                padding: 4rem 0;
+            }
+        }
+        @media (max-width: 768px) {
+            .carousel-caption h1 {
+                font-size: 2rem;
+            }
+            .carousel-caption p {
+                font-size: 1rem;
+            }
+            .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+        @media (max-width: 576px) {
+            .carousel-item {
+                height: 60vh;
+            }
+            .carousel-caption h1 {
+                font-size: 1.5rem;
+            }
+            .section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">珠海恒华电梯</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon text-white"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#home">首页</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#intro">公司简介</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#advantage">核心优势</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#project">经典工程</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#service">服务体系</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">联系我们</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 轮播图（首页） -->
+    <section id="home" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://picsum.photos/1920/1080?random=1" class="d-block w-100" alt="日立电梯合作商">
+                <div class="carousel-caption d-md-block">
+                    <h1>日立电梯授权核心代理商</h1>
+                    <p>国家A级安装维修改造资质 | 港澳地区唯一授权安装单位 | 全链条电梯解决方案服务商</p>
+                    <a href="#contact" class="btn btn-warning btn-lg">立即咨询</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://picsum.photos/1920/1080?random=2" class="d-block w-100" alt="电梯安装维保">
+                <div class="carousel-caption d-md-block">
+                    <h1>集销售·安装·维修·保养于一体</h1>
+                    <p>60+专业技术团队 | 100%日立原厂配件 | 24小时全天候售后服务</p>
+                    <a href="#service" class="btn btn-warning btn-lg">了解服务</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://picsum.photos/1920/1080?random=3" class="d-block w-100" alt="精品工程案例">
+                <div class="carousel-caption d-md-block">
+                    <h1>匠心打造精品电梯工程</h1>
+                    <p>青茂口岸 | 珠海机场 | 横琴澳门新街坊 | 北师港浸大等标杆项目合作方</p>
+                    <a href="#project" class="btn btn-warning btn-lg">查看案例</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#home" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#home" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </section>
+
+    <!-- 公司简介 -->
+    <section id="intro" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>公司简介</h2>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://picsum.photos/800/600?random=4" class="img-fluid rounded shadow" alt="珠海恒华电梯办公环境">
+                </div>
+                <div class="col-lg-6">
+                    <div class="intro-card">
+                        <p class="fs-5">珠海市恒华电梯设备有限公司成立于2012年7月，注册资金1050万元，坐落于珠海市香洲区吉大石花西路66号盈信国际大厦1407，是一家集电梯<span class="text-primary fw-bold">销售、安装、维修、保养及改造</span>于一体的现代化专业化企业。</p>
+                        <p class="mt-3">公司持有国家A级电梯安装维修改造资质，为中国电梯协会会员单位，长期与日立电梯深度合作，是其珠海地区主要销售安装指定代理商，更是<span class="text-primary fw-bold">日立电梯港澳地区唯一授权安装单位</span>。</p>
+                        <ul class="intro-list">
+                            <li><i class="fas fa-user-tie"></i> 现有专业员工60余人，持证技术人员50+，工程师/高级工程师各4名</li>
+                            <li><i class="fas fa-tools"></i> 配备全套现代化电梯安装、维修专用设备</li>
+                            <li><i class="fas fa-elevator"></i> 主营乘客/载货/观光/别墅电梯，自动扶梯/人行道，杂物电梯等</li>
+                            <li><i class="fas fa-check-circle"></i> 秉持"客户为先、坚守诚信"核心价值观，走规范化、规模化、专业化发展道路</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心优势 -->
+    <section id="advantage" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>核心优势</h2>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-3">
+                    <div class="advantage-card">
+                        <i class="fas fa-certificate"></i>
+                        <h3>权威资质</h3>
+                        <p>国家A级电梯安装维修改造资质，中国电梯协会会员，日立官方双重授权，资质齐全实力保障</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="advantage-card">
+                        <i class="fas fa-brand"></i>
+                        <h3>品牌专研</h3>
+                        <p>专注日立品牌全链条服务，极致钻研核心参数与设计逻辑，提供原厂标准精准服务</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="advantage-card">
+                        <i class="fas fa-parts"></i>
+                        <h3>原厂配件</h3>
+                        <p>100%采用日立原厂配件，杜绝兼容性风险，保障电梯设备使用寿命与运行稳定性</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="advantage-card">
+                        <i class="fas fa-team"></i>
+                        <h3>专业团队</h3>
+                        <p>资深技术团队持证上岗，定期专业培训，经验丰富、训练有素，打造精品电梯工程</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="advantage-card">
+                        <i class="fas fa-solution"></i>
+                        <h3>定制方案</h3>
+                        <p>根据建筑需求量身定制电梯解决方案，从设计交底到井道指导，全流程专业把控</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="advantage-card">
+                        <i class="fas fa-service"></i>
+                        <h3>完善售后</h3>
+                        <p>24/7全天候响应，免费保修一年，长期零配件供应，全生命周期维保服务</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="advantage-card">
+                        <i class="fas fa-project"></i>
+                        <h3>标杆案例</h3>
+                        <p>服务珠海机场、青茂口岸、横琴澳门新街坊等众多政企标杆项目，口碑卓著</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="advantage-card">
+                        <i class="fas fa-management"></i>
+                        <h3>科学管理</h3>
+                        <p>引进先进技术与现代管理体系，秉持节能、稳定、安全理念，标准化作业流程</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 经典工程 -->
+    <section id="project" class="section bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>经典工程案例</h2>
+            </div>
+            <div class="row">
+                <!-- 标杆工程1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://picsum.photos/600/400?random=5" alt="青茂口岸电梯工程">
+                        <div class="card-body">
+                            <h5>青茂口岸</h5>
+                            <p class="text-muted">50台电梯安装 | 2021年完工</p>
+                            <p>珠海重要口岸标杆项目，为口岸通行提供高效、安全的电梯交通解决方案</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 标杆工程2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://picsum.photos/600/400?random=6" alt="珠海机场电梯工程">
+                        <div class="card-body">
+                            <h5>珠海机场</h5>
+                            <p class="text-muted">3台电梯安装 | 2021年完工</p>
+                            <p>适配机场高流量通行需求，打造稳定、耐用的机场专属电梯配套工程</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 标杆工程3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://picsum.photos/600/400?random=7" alt="横琴澳门新街坊">
+                        <div class="card-body">
+                            <h5>横琴澳门新街坊</h5>
+                            <p class="text-muted">101台电梯安装 | 2024年完工</p>
+                            <p>粤澳合作标杆项目，一/二/三标全标段电梯安装，保障社区便捷出行</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 标杆工程4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://picsum.photos/600/400?random=8" alt="北师港浸大二期">
+                        <div class="card-body">
+                            <h5>北师港浸大二期</h5>
+                            <p class="text-muted">29台电梯安装 | 2022年完工</p>
+                            <p>高校校园配套工程，为师生打造安全、舒适的校园电梯通行环境</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 标杆工程5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://picsum.photos/600/400?random=9" alt="万科琴澳传奇">
+                        <div class="card-body">
+                            <h5>万科琴澳传奇</h5>
+                            <p class="text-muted">42台电梯安装 | 2024年完工</p>
+                            <p>高端住宅项目，定制适配住宅需求的电梯解决方案，提升居住体验</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 标杆工程6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://picsum.photos/600/400?random=10" alt="香山迎宾馆">
+                        <div class="card-body">
+                            <h5>香山迎宾馆</h5>
+                            <p class="text-muted">31台电梯安装 | 2023年完工</p>
+                            <p>高端政务接待场所，打造静音、平稳、安全的高端电梯配套服务</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <p class="text-muted">更多工程案例：仁恒滨海中心、中大金融大厦、横琴总部大厦、保利国际广场等</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务体系 -->
+    <section id="service" class="section service-bg">
+        <div class="container">
+            <div class="section-title">
+                <h2>全链条服务体系</h2>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://picsum.photos/800/600?random=11" class="img-fluid rounded shadow" alt="电梯安装服务">
+                </div>
+                <div class="col-lg-6 d-flex align-items-center">
+                    <div>
+                        <h3 class="text-primary fw-bold mb-3">从前期设计到终身维保，一站式解决方案</h3>
+                        <div class="service-step">
+                            <div class="step-num">1</div>
+                            <div>设计图纸技术交底、图纸确认，专业对接建筑设计需求</div>
+                        </div>
+                        <div class="service-step">
+                            <div class="step-num">2</div>
+                            <div>井道施工全程监督、测量与技术指导，保障施工符合标准</div>
+                        </div>
+                        <div class="service-step">
+                            <div class="step-num">3</div>
+                            <div>电梯运输及全程保险，确保设备运输安全无损坏</div>
+                        </div>
+                        <div class="service-step">
+                            <div class="step-num">4</div>
+                            <div>专业安装调试，缺件快速增补，严格遵循日立原厂安装标准</div>
+                        </div>
+                        <div class="service-step">
+                            <div class="step-num">5</div>
+                            <div>协助官方报检，确保电梯顺利通过验收并投入使用</div>
+                        </div>
+                        <div class="service-step">
+                            <div class="step-num">6</div>
+                            <div>免费保修一年，长期原厂零配件供应，24小时应急维保</div>
+                        </div>
+                        <div class="service-step">
+                            <div class="step-num">7</div>
+                            <div>电梯后期改造、升级服务，延长设备使用寿命，提升运行效率</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>联系我们</h2>
+            </div>
+            <div class="row">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="contact-card">
+                        <h3>联系方式</h3>
+                        <ul class="contact-list">
+                            <li><i class="fas fa-user"></i> <span>联系人：叶玉珍</span></li>
+                            <li><i class="fas fa-phone"></i> <span>联系电话：13684938200</span></li>
+                            <li><i class="fas fa-envelope"></i> <span>企业邮箱：hhdtcyp@163.com</span></li>
+                            <li><i class="fas fa-map-marker-alt"></i> <span>公司地址：珠海市香洲区吉大石花西路66号盈信国际大厦1407</span></li>
+                            <li><i class="fas fa-clock"></i> <span>工作时间：周一至周五 9:00-18:00</span></li>
+                        </ul>
+                        <div class="mt-4">
+                            <p>我们将竭诚为您提供专业的电梯解决方案，期待与您携手合作！</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="contact-form">
+                        <h3 class="text-primary fw-bold mb-4">在线咨询</h3>
+                        <form>
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label">您的姓名</label>
+                                    <input type="text" class="form-control" id="name" placeholder="请输入姓名" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">联系电话</label>
+                                    <input type="tel" class="form-control" id="phone" placeholder="请输入手机号" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="company" class="form-label">所属企业</label>
+                                <input type="text" class="form-control" id="company" placeholder="请输入企业名称（个人可填无）">
+                            </div>
+                            <div class="mb-3">
+                                <label for="demand" class="form-label">需求类型</label>
+                                <select class="form-select" id="demand">
+                                    <option value="">请选择您的需求</option>
+                                    <option value="sale">电梯销售咨询</option>
+                                    <option value="install">电梯安装服务</option>
+                                    <option value="maintain">电梯维修保养</option>
+                                    <option value="transform">电梯改造升级</option>
+                                    <option value="other">其他问题咨询</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">需求详情</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="请详细描述您的需求，我们将尽快与您联系"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100">提交咨询</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">珠海市恒华电梯设备有限公司</div>
+            <p>日立电梯珠海地区主要代理商 | 港澳地区唯一授权安装单位</p>
+            <p>国家A级电梯安装维修改造资质 | 中国电梯协会会员单位</p>
+            <div class="copyright">
+                <p>© 2025 珠海市恒华电梯设备有限公司 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 脚本引入 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                // 移动端点击导航后关闭菜单
+                const navbarCollapse = document.getElementById('navbarNav');
+                if (navbarCollapse.classList.contains('show')) {
+                    new bootstrap.Collapse(navbarCollapse).hide();
+                }
+            });
+        });
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow');
+                navbar.style.padding = '0.8rem 0';
+            } else {
+                navbar.classList.remove('shadow');
+                navbar.style.padding = '1rem 0';
+            }
+        });
+
+        // 表单提交提示
+        const form = document.querySelector('form');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('您的咨询已提交，我们将在1个工作日内与您联系！');
+            form.reset();
+        });
+    </script>
+</body>
+</html>
